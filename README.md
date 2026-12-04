@@ -4,12 +4,12 @@
 
 # ColorCC
 
-**A ColorOS-style control centre for Samsung One UI 9, 8.5 and 8**
+**A ColorOS-style control centre for Samsung One UI 9.5, 9, 8.5 and 8**
 
 Glass surfaces, live blur and spring motion in place of One UI's quick panel, as an LSPosed module.
 
-<img src="https://img.shields.io/badge/version-1.2-c0405e?style=for-the-badge" alt="Version 1.2">
-<img src="https://img.shields.io/badge/One%20UI-9%20%7C%208.5%20%7C%208-1428a0?style=for-the-badge&logo=samsung&logoColor=white" alt="One UI 9, 8.5 and 8">
+<img src="https://img.shields.io/badge/version-1.2-c0405e?style=for-the-badge" alt="Version 1.4">
+<img src="https://img.shields.io/badge/One%20UI-9%20%7C%208.5%20%7C%208-1428a0?style=for-the-badge&logo=samsung&logoColor=white" alt="One UI 9.5, 9, 8.5 and 8">
 <img src="https://img.shields.io/badge/LSPosed-module-6a45d6?style=for-the-badge" alt="LSPosed module">
 <img src="https://img.shields.io/badge/root-required-2b2b33?style=for-the-badge" alt="Root required">
 <br>
@@ -118,7 +118,7 @@ On other One UI versions ColorCC leaves the stock panel alone.
 
 ## Installation
 
-1. Download **`ColorCC-v1.2.apk`** from the [Releases](../../releases) page and install it.
+1. Download **`ColorCC-v1.4.apk`** from the [Releases](../../releases) page and install it.
 2. In **LSPosed > Modules**, enable **ColorCC** and tick **System UI** in its scope.
 3. Restart System UI, either by rebooting or by running this in a root terminal:
    ```sh
